@@ -9,7 +9,7 @@ robots.txt, sitemap.xml
 assets/css/style.css
 assets/js/main.js
 assets/fonts/        Fraunces + Inter (latin subset, SIL Open Font License)
-assets/media/        favicon, touch icon, social preview, photo
+assets/media/        logo (SVG + 512 PNG), touch icon, social preview, photo
 ```
 
 ## Running locally
